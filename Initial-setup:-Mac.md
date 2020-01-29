@@ -1,4 +1,4 @@
-# Schedules setup - Mac
+# SRCTWeb setup - Mac
 
 If you haven't already, please follow the [SRCT initial setup instructions for Mac](https://github.com/srct/welcome/blob/master/initial-setup-mac.md) to install the prerequisite software.
 
