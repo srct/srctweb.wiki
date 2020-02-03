@@ -1,6 +1,4 @@
-# SRCTWeb setup - Windows
-
-If you haven't already, please follow the [SRCT initial setup instructions for Windows](https://github.com/srct/welcome/blob/master/initial-setup-windows.md) to install the prerequisite software.
+**If you haven't already, please follow the [SRCT initial setup instructions for Windows](https://github.com/srct/welcome/blob/master/initial-setup-windows.md) to install the prerequisite software.**
 
 Open Git Bash and navigate to your SRCT projects directory.
 
