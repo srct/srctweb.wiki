@@ -38,4 +38,4 @@ This will probably fail -- if it does, run `rm Gemfile.lock` and try again.
 
 Finally, run this to start the SRCTWeb development server:
 
-    jekyll serve
+    bundle exec jekyll serve
