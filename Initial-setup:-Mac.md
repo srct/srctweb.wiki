@@ -14,7 +14,14 @@ To activate `rbenv`, run the command
 
     rbenv init
 
-and follow the instructions that come up. Depending on the shell you use, it will ask you to insert some code at the end of your shell configuration. 
+and follow the instructions that come up. Depending on the shell you use, it will ask you to insert some code at the end of your shell configuration. For example, if a set of instructions are printed out such as:
+```
+Load rbenv automatically by appending
+The following to ~/.bash_profile:
+```
+run the following: `echo 'eval "$(rbenv init -)"' >> ~/.bash_profile`.
+
+Restart your shell so that the changes take effect.
 
 And then install Ruby 2.6.5 with 
 
@@ -29,7 +36,7 @@ Bundler is the ruby program used to install ruby packages. To install it, simply
 
     gem install bundler
 
-### 3. Clone Schedules
+### 3. Clone SRCTWeb
 
 In your SRCT projects directory, run the following command to clone the SRCTweb codebase to your machine
 
@@ -49,4 +56,4 @@ This will probably fail -- if it does, run `rm Gemfile.lock` and try again.
 
 Run the website by running the command
 
-    jekyll serve
+    bundle exec jekyll serve
